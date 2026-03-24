@@ -1,0 +1,6 @@
+__pycache__/
+.env
+*.xlsx
+*.log
+.DS_Store
+.idea/
